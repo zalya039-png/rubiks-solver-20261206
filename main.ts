@@ -932,7 +932,9 @@ function buildViews(cube: Cubie, facelets: string): View[] {
 // ============================================================ the driver
 //
 // Node budgets (work, not time): a first-solution pass on the plain view, then one
-// improvement pass over all six views, each capped, drawn from a per-cube pool. A cube
+// improvement pass over all six views, each capped, drawn from a per-cube pool
+// (48M charged nodes per cube, about 18 s for a set of ten including table generation).
+// A cube
 // already at STOP_LEN moves is left alone: that is at or under par for most pars, and the
 // time is better spent on the rest of the set.
 
